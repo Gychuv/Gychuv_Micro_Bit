@@ -53,6 +53,12 @@ function Gychuv () {
         `)
     basic.clearScreen()
 }
+function Wireless_Transmission () {
+    radio.setGroup(216)
+    radio.setFrequencyBand(30)
+    radio.sendNumber(123)
+    radio.sendString("OK")
+}
 input.onButtonPressed(Button.B, function () {
     basic.showLeds(`
         # # # # #
