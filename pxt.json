@@ -6,7 +6,8 @@
         "core": "*",
         "radio": "*",
         "microphone": "*",
-        "audio-recording": "*"
+        "audio-recording": "*",
+        "power": "github:microbit-foundation/pxt-microbit-v2-power#v0.2.7"
     },
     "files": [
         "main.blocks",
